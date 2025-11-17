@@ -1,0 +1,127 @@
+  <!DOCTYPE html>
+  <html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sanek077 | Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+
+    <!-- === HEADER === -->
+    <header class="header">
+      <div class="container">
+        <h1 data-i18n="header.title">Портфолио Sanek077</h1>
+        <nav class="nav">
+          <a href="#about" data-i18n="nav.about">Обо мне</a>
+          <a href="#certificates" data-i18n="nav.certificates">Сертификаты</a>
+          <a href="#skills" data-i18n="nav.skills">Навыки</a>
+          <a href="#projects" data-i18n="nav.projects">Проекты</a>
+          <a href="#contact" data-i18n="nav.contact">Контакты</a>
+        </nav>
+
+        <select id="languageSwitcher" class="lang-switch">
+          <option value="ru">RU</option>
+          <option value="en">EN</option>
+          <option value="kk">KK</option>
+        </select>
+      </div>
+    </header>
+
+    <!-- === MAIN === -->
+    <main>
+      <section id="about" class="section">
+        <h2 data-i18n="about.title">Обо мне</h2>
+        <p data-i18n="about.text">Привет! Я Саша — фронтенд-разработчик с упором на проекты с искусственным интеллектом. Люблю решать сложные задачи и писать чистый код.</p>
+      </section>
+
+      <section id="certificates" class="certificates section">
+    <h2 data-i18n="certificates.title">Мои сертификаты</h2>
+    <div class="certificates-grid">
+      <a href="images/certificate-786542 (1).pdf" target="_blank" class="certificate-card">
+        <img src="images/certificate-786542_page-0001.jpg" alt="Certificate 1">
+        
+      </a>
+    </div>
+  </section>
+<section id="skills" class="skills section">
+  <h2 data-i18n="skills.title">Мои навыки</h2>
+  <div class="skills-grid">
+    <div class="skill" data-skill="90">
+      <div class="skill-header">
+        <span>HTML / CSS</span>
+        <span class="skill-percent">0%</span>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-level"></div>
+      </div>
+    </div>
+
+    <div class="skill" data-skill="75">
+      <div class="skill-header">
+        <span>JavaScript</span>
+        <span class="skill-percent">0%</span>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-level"></div>
+      </div>
+    </div>
+
+    <div class="skill" data-skill="80">
+      <div class="skill-header">
+        <span>Python</span>
+        <span class="skill-percent">0%</span>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-level"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="projects">
+  <h2 data-i18n="projects.title">Мои проекты</h2>
+  <div class="projects-grid">
+
+    <a href="https://github.com/sanek077/2025-2026/tree/main/document" target="_blank" class="project-card">
+  <img src="images/1.png" alt="Project 1">  
+  <span class="lang-tag" data-i18n="projects.project1">Когнитивный Ассемблер Документов (КАД)</span>
+</a>
+
+<a href="https://github.com/sanek077/2025-2026/tree/main/chat%20gpt" target="_blank" class="project-card">
+  <img src="images/2.png" alt="Project 2">
+  <span class="lang-tag" data-i18n="projects.project2">Аналог чата GPT</span>
+</a>
+
+<a href="https://github.com/sanek077/2025-2026/blob/main/critic/app.py" target="_blank" class="project-card">
+  <img src="images/3.png" alt="Project 3">
+  <span class="lang-tag" data-i18n="projects.project3">«Нейро-критик Кинопоиска»</span>
+</a>
+
+  </div>
+</section>
+
+
+
+<div class="contact-links">
+  <a href="https://wa.me/77775777466" target="_blank" 
+     class="contact-btn whatsapp-link" 
+     data-i18n="contact.whatsapp">
+     💬 Написать в WhatsApp
+  </a>
+</div>
+
+
+
+
+
+    </main>
+
+    <!-- === FOOTER === -->
+    <footer class="footer">
+      <p>© 2025</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>

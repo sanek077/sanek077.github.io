@@ -1,0 +1,30 @@
+{
+  "header": { 
+    "title": "Sash077 Portfolio" 
+  },
+  "nav": {
+    "about": "About Me",
+    "certificates": "Certificates",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "about": {
+    "title": "About Me",
+    "text": "Hi! I'm Sasha — a frontend developer and designer with a focus on AI-driven projects. I enjoy solving complex problems and writing clean, powerful code."
+  },
+  "certificates": {
+    "title": "Certificates & Achievements"
+  },
+  "skills": {
+    "title": "Skills & Technologies"
+  },
+  "projects": {
+  "project1": "Cognitive Document Assembler (CDA)",
+  "project2": "GPT Chat Analog",
+  "project3": "Kinopoisk Neuro-Critic"
+},
+"contact": {
+  "whatsapp": "Message on WhatsApp"
+}
+}
